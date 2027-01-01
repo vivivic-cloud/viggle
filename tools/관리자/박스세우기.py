@@ -8,7 +8,7 @@
   `name · kind · icon · tone · link · parent · plain · todo · used · created · touched`.
   `link` 는 **빈칸으로 둔다.** 손잡이(`shared/viggle.js`)가 그 칸을 **아예 안 쓴다**
   (프로그램 박스 열다섯 전부 빈칸이고 다 돈다). 10-15 에 그것 때문에 82시간을 헛되이 세웠다.
-⚠ `plain: true` 로 두지 마라 — 그 박스에서는 **짚기가 안 걸린다**(10-13 공유판 반품스캔이 그랬다).
+⚠ `plain: true` 로 두지 않는다 — 그 박스에서는 위치 지정이 되지 않는다.
 ⚠ 새 프로그램은 **셋**을 다 갖춰야 한다 — 박스 · 손잡이 · 전담 작업자. 이것은 그 첫째다.
 """
 import json, sys, time, urllib.parse, urllib.request
